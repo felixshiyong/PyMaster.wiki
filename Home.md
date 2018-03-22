@@ -3,7 +3,7 @@ Share wisdoms for Py projects with Py engineers
 
 # Chap1: Basics 
 ## Installation:
-https://www.tutorialspoint.com/python/python_environment.htm
+[Installation Steps](https://www.tutorialspoint.com/python/python_environment.htm)
 
 ## Variables:
 No declaration is required to reserve a space for variables. <br />
@@ -19,7 +19,7 @@ Python's dictionaries are kind of hash table type. They work like associative ar
 Dictionaries are enclosed by curly braces ({ }) and values can be assigned and accessed using square braces ([]).
 
 ## Escape Characters: 
-https://www.tutorialspoint.com/python/python_strings.htm
+[Escape Characters Tips](https://www.tutorialspoint.com/python/python_strings.htm)
 
 ## Operations for List : 
 [] <br/>
