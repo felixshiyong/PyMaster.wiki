@@ -29,6 +29,11 @@ print ("Employee.__module__:", Employee.__module__)<br/>
 print ("Employee.__bases__:", Employee.__bases__)<br/>
 print ("Employee.__dict__:", Employee.__dict__)<br/>
 
+## Regular Expression
+re - re.match(pattern, string, flags=0) <br/>
+re - re.search(pattern, string, flags=0) <br/>
+https://www.tutorialspoint.com/python/python_reg_expressions.htm <br/>
+
 
 
 
