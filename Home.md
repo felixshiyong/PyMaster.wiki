@@ -29,7 +29,7 @@ len([1, 2, 3])	3	Length <br />
 3 in [1, 2, 3]	True	Membership <br />
 for x in [1, 2, 3]: print x,	1 2 3	Iteration <br />
 
-Sr.No.	Function with Description
+Sr.No.	Function with Description<br />
 1	cmp(list1, list2)
 Compares elements of both lists. <br />
 2	len(list)
