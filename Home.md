@@ -112,4 +112,14 @@ cal = calendar.month(2008, 1)<br />
 print ("Here is the calendar:")<br />
 print (cal)<br />
 
+## Exception and assertion
+The assert Statement
+When it encounters an assert statement, Python evaluates the accompanying expression, which is hopefully true. If the expression is false, Python raises an AssertionError exception.
+The syntax for assert is −
+assert Expression[, Arguments]
+If the assertion fails, Python uses ArgumentExpression as the argument for the AssertionError. AssertionError exceptions can be caught and handled like any other exception using the try-except statement, but if not handled, they will terminate the program and produce a traceback.<br/>
+An exception is an event, which occurs during the execution of a program that disrupts the normal flow of the program's instructions. In general, when a Python script encounters a situation that it cannot cope with, it raises an exception. An exception is a Python object that represents an error.
 
+When a Python script raises an exception, it must either handle the exception immediately otherwise it terminates and quits.
+Handling an exception
+If you have some suspicious code that may raise an exception, you can defend your program by placing the suspicious code in a try: block. After the try: block, include an except: statement, followed by a block of code which handles the problem as elegantly as possible.<br/> 
