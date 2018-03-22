@@ -107,7 +107,9 @@ Adds dictionary dict2's key-values pairs to dict<br />
 Returns list of dictionary dict's values<br />
 
 ## Date and Time
-import calendar
-cal = calendar.month(2008, 1)
-print ("Here is the calendar:")
-print (cal)
+import calendar<br />
+cal = calendar.month(2008, 1)<br />
+print ("Here is the calendar:")<br />
+print (cal)<br />
+
+
