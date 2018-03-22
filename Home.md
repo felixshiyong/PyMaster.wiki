@@ -22,6 +22,7 @@ Dictionaries are enclosed by curly braces ({ }) and values can be assigned and a
 https://www.tutorialspoint.com/python/python_strings.htm
 
 ## Operations for List : 
+[] <br/>
 del list1[2];
 len([1, 2, 3])	3	Length <br />
 [1, 2, 3] + [4, 5, 6]	[1, 2, 3, 4, 5, 6]	Concatenation <br />
@@ -62,12 +63,14 @@ Reverses objects of list in place<br />
 Sorts objects of list, use compare func if given<br />
 
 ## Operations for Turpe
+() <br/>
 Python Expression	Results	Description <br />
 L[2]	'SPAM!'	Offsets start at zero<br />
 L[-2]	'Spam'	Negative: count from the right<br />
 L[1:]	['Spam', 'SPAM!']	Slicing fetches sections<br />
 
 ## Operations for Dict
+dict = {'Name': 'Zara', 'Age': 7, 'Class': 'First'} <br/>
 Sr.No.	Function with Description<br />
 1	cmp(dict1, dict2)
 Compares elements of both dict.<br />
