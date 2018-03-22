@@ -1,7 +1,7 @@
 Welcome to the PyMaster wiki!
 Share wisdoms for Py projects with Py engineers
 
-Chap1: <pre><code>Chap1</code></pre>
+# Chap1: 
 Installation:
 https://www.tutorialspoint.com/python/python_environment.htm
 
