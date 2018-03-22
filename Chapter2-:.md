@@ -40,7 +40,7 @@ Python offers two different primitive operations based on regular expressions: m
 ## Common Gateway Interface & Web Programming.
 https://www.tutorialspoint.com/python/python_cgi_programming.htm <br/>
 https://wiki.python.org/moin/WebProgramming<br/>
-### Server Programming
+### `Server Programming`
 
 ### Client Programming
 
