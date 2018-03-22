@@ -38,5 +38,8 @@ Matching Versus Searching<br/>
 Python offers two different primitive operations based on regular expressions: match checks for a match only at the beginning of the string, while search checks for a match anywhere in the string (this is what Perl does by default).<br/>
 
 ## Common Gateway Interface 
+https://www.tutorialspoint.com/python/python_cgi_programming.htm <br/>
 
+## Database access
+https://www.tutorialspoint.com/python/python_database_access.htm<br/>
 
