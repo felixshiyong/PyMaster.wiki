@@ -40,13 +40,12 @@ Python offers two different primitive operations based on regular expressions: m
 ## Common Gateway Interface & Web Programming.
 https://www.tutorialspoint.com/python/python_cgi_programming.htm <br/>
 https://wiki.python.org/moin/WebProgramming<br/>
-### _Server Programming_
 
+### _Server Programming_
+<span style="color:blue">some *This is Blue italic.* text</span>
 ### _Client Programming_
 
 ### _Related Links_
-
-
 
 ## Database access
 https://www.tutorialspoint.com/python/python_database_access.htm<br/>
