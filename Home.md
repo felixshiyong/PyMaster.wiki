@@ -67,4 +67,38 @@ L[2]	'SPAM!'	Offsets start at zero<br />
 L[-2]	'Spam'	Negative: count from the right<br />
 L[1:]	['Spam', 'SPAM!']	Slicing fetches sections<br />
 
+## Operations for Dict
+Sr.No.	Function with Description<br />
+1	cmp(dict1, dict2)
+Compares elements of both dict.<br />
+2	len(dict)
+Gives the total length of the dictionary. This would be equal to the number of items in the dictionary.<br />
+3	str(dict)
+Produces a printable string representation of a dictionary<br />
+4	type(variable)
+Returns the type of the passed variable. If passed variable is dictionary, then it would return a dictionary type.<br />
+
+Python includes following dictionary methods −<br />
+
+Sr.No.	Methods with Description<br />
+1	dict.clear()
+Removes all elements of dictionary dict<br />
+2	dict.copy()
+Returns a shallow copy of dictionary dict<br />
+3	dict.fromkeys()
+Create a new dictionary with keys from seq and values set to value.<br />
+4	dict.get(key, default=None)
+For key key, returns value or default if key not in dictionary<br />
+5	dict.has_key(key)
+Returns true if key in dictionary dict, false otherwise<br />
+6	dict.items()
+Returns a list of dict's (key, value) tuple pairs<br />
+7	dict.keys()
+Returns list of dictionary dict's keys<br />
+8	dict.setdefault(key, default=None)
+Similar to get(), but will set dict[key]=default if key is not already in dict<br />
+9	dict.update(dict2)
+Adds dictionary dict2's key-values pairs to dict<br />
+10	dict.values()
+Returns list of dictionary dict's values<br />
 
