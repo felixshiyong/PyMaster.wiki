@@ -21,8 +21,13 @@ Dictionaries are enclosed by curly braces ({ }) and values can be assigned and a
 Escape Characters: 
 https://www.tutorialspoint.com/python/python_strings.htm
 
-
-
+List Operations: 
+del list1[2];
+len([1, 2, 3])	3	Length
+[1, 2, 3] + [4, 5, 6]	[1, 2, 3, 4, 5, 6]	Concatenation
+['Hi!'] * 4	['Hi!', 'Hi!', 'Hi!', 'Hi!']	Repetition
+3 in [1, 2, 3]	True	Membership
+for x in [1, 2, 3]: print x,	1 2 3	Iteration
 
 
 
