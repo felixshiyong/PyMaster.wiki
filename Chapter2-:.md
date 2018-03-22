@@ -32,13 +32,13 @@ class Employee: <br/>
 ## Regular Expression
 re - re.match(pattern, string, flags=0) <br/>
 re - re.search(pattern, string, flags=0) <br/>
-https://www.tutorialspoint.com/python/python_reg_expressions.htm <br/>
+[Regular Expression Web](https://www.tutorialspoint.com/python/python_reg_expressions.htm) <br/>
 
 Matching Versus Searching<br/>
 Python offers two different primitive operations based on regular expressions: match checks for a match only at the beginning of the string, while search checks for a match anywhere in the string (this is what Perl does by default).<br/>
 
 ## Common Gateway Interface & Web Programming.
-https://www.tutorialspoint.com/python/python_cgi_programming.htm <br/>
+[CGI web](https://www.tutorialspoint.com/python/python_cgi_programming.htm) <br/>
 [WebProgramming Page](https://wiki.python.org/moin/WebProgramming)<br/>
 
 ### _Server Programming_
