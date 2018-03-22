@@ -48,7 +48,7 @@ Python offers two different primitive operations based on regular expressions: m
 ### _Related Links_
 
 ## Database access
-https://www.tutorialspoint.com/python/python_database_access.htm<br/>
+[Database access Web](https://www.tutorialspoint.com/python/python_database_access.htm)<br/>
 
 
 
