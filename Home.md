@@ -106,3 +106,8 @@ Adds dictionary dict2's key-values pairs to dict<br />
 10	dict.values()
 Returns list of dictionary dict's values<br />
 
+## Date and Time
+import calendar
+cal = calendar.month(2008, 1)
+print ("Here is the calendar:")
+print (cal)
