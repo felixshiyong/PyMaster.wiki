@@ -1,11 +1,11 @@
 Welcome to the PyMaster wiki!
 Share wisdoms for Py projects with Py engineers
 
-# Chap1: Basics 
-## Installation:
+Chap1: Basics 
+Installation:
 https://www.tutorialspoint.com/python/python_environment.htm
 
-## Variables:
+Variables:
 No declaration is required to reserve a space for variables. 
 Standard data types:
 Numbers
