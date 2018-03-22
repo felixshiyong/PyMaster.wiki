@@ -31,33 +31,33 @@ for x in [1, 2, 3]: print x,	1 2 3	Iteration <br />
 
 Sr.No.	Function with Description
 1	cmp(list1, list2)
-Compares elements of both lists.
+Compares elements of both lists. <br />
 2	len(list)
-Gives the total length of the list.
+Gives the total length of the list.<br />
 3	max(list)
-Returns item from the list with max value.
+Returns item from the list with max value.<br />
 4	min(list)
-Returns item from the list with min value.
+Returns item from the list with min value.<br />
 5	list(seq)
-Converts a tuple into list.
-Python includes following list methods
-Sr.No.	Methods with Description
+Converts a tuple into list.<br />
+Python includes following list methods<br />
+Sr.No.	Methods with Description<br />
 1	list.append(obj)
-Appends object obj to list
+Appends object obj to list<br />
 2	list.count(obj)
-Returns count of how many times obj occurs in list
+Returns count of how many times obj occurs in list<br />
 3	list.extend(seq)
-Appends the contents of seq to list
+Appends the contents of seq to list<br />
 4	list.index(obj)
-Returns the lowest index in list that obj appears
+Returns the lowest index in list that obj appears<br />
 5	list.insert(index, obj)
-Inserts object obj into list at offset index
+Inserts object obj into list at offset index<br />
 6	list.pop(obj=list[-1])
-Removes and returns last object or obj from list
+Removes and returns last object or obj from list<br />
 7	list.remove(obj)
-Removes object obj from list
+Removes object obj from list<br />
 8	list.reverse()
-Reverses objects of list in place
+Reverses objects of list in place<br />
 9	list.sort([func])
-Sorts objects of list, use compare func if given
+Sorts objects of list, use compare func if given<br />
 
