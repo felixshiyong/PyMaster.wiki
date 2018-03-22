@@ -70,6 +70,7 @@ L[-2]	'Spam'	Negative: count from the right<br />
 L[1:]	['Spam', 'SPAM!']	Slicing fetches sections<br />
 
 ## Operations for Dict
+{} <br/>
 dict = {'Name': 'Zara', 'Age': 7, 'Class': 'First'} <br/>
 Sr.No.	Function with Description<br />
 1	cmp(dict1, dict2)
