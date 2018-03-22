@@ -21,7 +21,7 @@ Dictionaries are enclosed by curly braces ({ }) and values can be assigned and a
 ## Escape Characters: 
 https://www.tutorialspoint.com/python/python_strings.htm
 
-## List Operations: 
+## Operations for List : 
 del list1[2];
 len([1, 2, 3])	3	Length <br />
 [1, 2, 3] + [4, 5, 6]	[1, 2, 3, 4, 5, 6]	Concatenation <br />
