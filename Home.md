@@ -61,3 +61,4 @@ Reverses objects of list in place<br />
 9	list.sort([func])
 Sorts objects of list, use compare func if given<br />
 
+## Operations for Turpe
