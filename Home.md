@@ -62,3 +62,9 @@ Reverses objects of list in place<br />
 Sorts objects of list, use compare func if given<br />
 
 ## Operations for Turpe
+Python Expression	Results	Description <br />
+L[2]	'SPAM!'	Offsets start at zero<br />
+L[-2]	'Spam'	Negative: count from the right<br />
+L[1:]	['Spam', 'SPAM!']	Slicing fetches sections<br />
+
+
