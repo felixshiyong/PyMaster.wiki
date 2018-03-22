@@ -33,8 +33,9 @@ print ("Employee.__dict__:", Employee.__dict__)<br/>
 re - re.match(pattern, string, flags=0) <br/>
 re - re.search(pattern, string, flags=0) <br/>
 https://www.tutorialspoint.com/python/python_reg_expressions.htm <br/>
+
 Matching Versus Searching<br/>
-Python offers two different primitive operations based on regular expressions: match checks for a match only at the <br/>beginning of the string, while search checks for a match anywhere in the string (this is what Perl does by default).<br/>
+Python offers two different primitive operations based on regular expressions: match checks for a match only at the beginning of the string, while search checks for a match anywhere in the string (this is what Perl does by default).<br/>
 
 
 
