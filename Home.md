@@ -22,7 +22,7 @@ Dictionaries are enclosed by curly braces ({ }) and values can be assigned and a
 [Escape Characters Tips](https://www.tutorialspoint.com/python/python_strings.htm)
 
 ##
-![](https://stackoverflow.com/questions/37845445/and-symbols-in-python)
+
 
 ## Operations for List : 
 [] <br/>
